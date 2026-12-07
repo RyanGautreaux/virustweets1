@@ -1,5 +1,7 @@
 # virustweets1: Coronavirus tweet IDs, 2020
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24957650.svg)](https://doi.org/10.5281/zenodo.24957650)
+
 Tweet IDs and timestamps for 450,617 unique tweets about the coronavirus, collected with the rtweet package in R using the search terms "coronavirus", "Covid-19" and "sars-cov-19", with retweets excluded (collection steps below).
 
 | File | Unique tweet IDs | Collected |
@@ -44,3 +46,7 @@ create_token(
 tweetscoronavirus1.df <- search_tweets(
   "coronavirus", n = 17999,  retryonratelimit = TRUE, include_rts = FALSE)
 etc.
+
+## Citation
+
+Gautreaux, R. J. (2026). *virustweets1: Coronavirus tweet IDs and timestamps, May and July–August 2020* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24957650

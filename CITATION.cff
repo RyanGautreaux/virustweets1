@@ -9,6 +9,7 @@ authors:
 version: 1.0.0
 date-released: 2026-12-07
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24957650
 repository-code: "https://github.com/RyanGautreaux/virustweets1"
 abstract: "Tweet IDs and creation timestamps for 450,617 unique tweets about the coronavirus, collected with rtweet in R from May 2 to 27, 2020 (345,898 IDs) and from July 17 to August 5, 2020 (104,719 IDs), using the search terms coronavirus, Covid-19 and sars-cov-19, with retweets excluded."
 keywords:
