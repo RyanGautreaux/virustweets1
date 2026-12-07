@@ -1,0 +1,20 @@
+{
+  "upload_type": "dataset",
+  "title": "virustweets1: Coronavirus tweet IDs and timestamps, May and July–August 2020",
+  "creators": [
+    {
+      "name": "Gautreaux, Ryan J.",
+      "orcid": "0000-0002-2804-4668"
+    }
+  ],
+  "description": "<p>Tweet IDs and creation timestamps for 450,617 unique tweets about the coronavirus, collected with the rtweet package in R using the search terms \"coronavirus\", \"Covid-19\" and \"sars-cov-19\", with retweets excluded.</p><ul><li><code>virustweets.csv</code>: 345,898 unique IDs, May 2 to 27, 2020</li><li><code>covdates.csv</code>: 104,719 unique IDs, July 17 to August 5, 2020</li></ul><p>Only IDs and timestamps are shared. Full tweets can be retrieved (hydrated) from the IDs where X API access allows.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "COVID-19",
+    "Twitter",
+    "tweet IDs",
+    "social media",
+    "public health communication"
+  ],
+  "version": "1.0.0"
+}

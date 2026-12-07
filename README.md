@@ -1,4 +1,20 @@
-# virustweets1
+# virustweets1: Coronavirus tweet IDs, 2020
+
+Tweet IDs and timestamps for 450,617 unique tweets about the coronavirus, collected with the rtweet package in R using the search terms "coronavirus", "Covid-19" and "sars-cov-19", with retweets excluded (collection steps below).
+
+| File | Unique tweet IDs | Collected |
+|---|---|---|
+| `virustweets.csv` | 345,898 | May 2–27, 2020 |
+| `covdates.csv` | 104,719 | July 17 – August 5, 2020 |
+
+Each row has two columns, `status_id` and `created_at`. The files contain some repeated rows from overlapping searches; the counts above are unique IDs, and the two files do not overlap.
+
+Only IDs and timestamps are shared, the form in which X (formerly Twitter) allows tweet collections to be passed on for research. Full tweets can be retrieved ("hydrated") from the IDs where X API access allows; deleted or protected tweets will not come back.
+
+**License:** CC BY 4.0 (see `LICENSE.md`).
+
+## Original collection notes
+
 Here are two different files that provide the dates and IDs for searches using RTWEET package on RSTUDIO using key terms  "coronavirus", "Covid-19", "sars-cov-19" 
 
 

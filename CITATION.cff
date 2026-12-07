@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "virustweets1: Coronavirus tweet IDs and timestamps, May and July–August 2020"
+type: dataset
+authors:
+  - family-names: Gautreaux
+    given-names: Ryan J.
+    orcid: "https://orcid.org/0000-0002-2804-4668"
+version: 1.0.0
+date-released: 2026-12-07
+license: CC-BY-4.0
+repository-code: "https://github.com/RyanGautreaux/virustweets1"
+abstract: "Tweet IDs and creation timestamps for 450,617 unique tweets about the coronavirus, collected with rtweet in R from May 2 to 27, 2020 (345,898 IDs) and from July 17 to August 5, 2020 (104,719 IDs), using the search terms coronavirus, Covid-19 and sars-cov-19, with retweets excluded."
+keywords:
+  - COVID-19
+  - Twitter
+  - tweet IDs
+  - social media
+  - public health communication
